@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AETHER & AXIS | ARCHITECTURE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;900&family=Inter:wght@300;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="loader" class="loader-overlay">
+        <div class="loader-bar"></div>
+        <div class="loader-text">AETHER & AXIS // INITIALIZING...</div>
+    </div>
+
+    <nav class="navbar">
+        <div class="brand">
+            <div class="logo">AETHER & AXIS</div>
+            <div class="slogan">BOUNDLESS ARCHITECTURE. WEARABLE FORM.</div>
+        </div>
+        <div class="nav-links">
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('store')">Store</button>
+            <button onclick="showPage('about')">Our Story</button>
+            <button onclick="showPage('contact')">Inquiry</button>
+        </div>
+    </nav>
+
+    <section id="home" class="page active">
+        <div class="hero-box">
+            <h1>SERIES 01</h1>
+            <p>A 50-PIECE STUDY IN FORM AND FUNCTION.</p>
+            <button class="shop-btn" onclick="showPage('store')">VIEW ARCHIVE</button>
+        </div>
+    </section>
+
+    <section id="store" class="page">
+        <div class="store-controls">
+            <div class="search-wrapper">
+                <input type="text" id="itemSearch" onkeyup="searchProducts()" placeholder="SEARCH COLLECTION...">
+            </div>
+            <div class="filter-wrapper">
+                <select id="categoryFilter" onchange="filterByCategory()">
+                    <option value="all">ALL CATEGORIES</option>
+                    <option value="tshirt">T-SHIRTS</option>
+                    <option value="pants">PANTS</option>
+                    <option value="hoodie">HOODIES</option>
+                    <option value="hats">HATS</option>
+                    <option value="acc">ACCESSORIES</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="store-grid" id="mainStoreGrid">
+            <div class="item tshirt"> <img src="https://cdn.pixabay.com/photo/2024/04/29/04/21/tshirt-8726721_1280.jpg" alt="TS-1"> <h3>T-SHIRT 01</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/e58edb186056305.656edc6207663.jpg" alt="TS-2"> <h3>T-SHIRT 02</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://tse1.explicit.bing.net/th/id/OIP._pJYrKt1WghC9mQfY04n-wHaHa?w=626&h=626&rs=1&pid=ImgDetMain&o=7&rm=3" alt="TS-3"> <h3>T-SHIRT 03</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://tse3.mm.bing.net/th/id/OIP.z7a4m01YRMB4tEzH1GmNcwHaHa?w=626&h=626&rs=1&pid=ImgDetMain&o=7&rm=3" alt="TS-4"> <h3>T-SHIRT 04</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://tse1.explicit.bing.net/th/id/OIP.7Fi1kpr1R2BVErwaTr4RtQHaHa?w=626&h=626&rs=1&pid=ImgDetMain&o=7&rm=3" alt="TS-5"> <h3>T-SHIRT 05</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://th.bing.com/th/id/R.12c7be25d274f0a959bd5afb947f93a1?rik=wPtd3Tks398bWg&riu=http%3a%2f%2fwww.famousinreal.life%2fcdn%2fshop%2fproducts%2fCornsilk_6f7830c3-11c0-4e26-a72f-eab1560b6f16_600x.jpg%3fv%3d1668002848&ehk=XAHpjZ6NEr370WbRa4nzbBWPRWd%2fxq0lk9wNz6jF8dI%3d&risl=&pid=ImgRaw&r=0" alt="TS-6"> <h3>T-SHIRT 06</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://blog.uberprints.com/content/images/size/w1600/2023/05/custom-golf-t-shirts-monoline-design-1.jpg" alt="TS-7"> <h3>T-SHIRT 07</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://tse3.mm.bing.net/th/id/OIP.EuLLY9iQM1YJWJD5bnXRNAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="TS-8"> <h3>T-SHIRT 08</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_opt_1/d74ea693051577.5e5b07d8be173.jpg" alt="TS-9"> <h3>T-SHIRT 09</h3> <p>R450.00</p> </div>
+            <div class="item tshirt"> <img src="https://cdn.fellame.com/uploads/2022/12/spiritual-70.png" alt="TS-10"> <h3>T-SHIRT 10</h3> <p>R450.00</p> </div>
+
+            <div class="item pants"> <img src="https://i5.walmartimages.com/asr/dddb528a-64dc-40ed-9479-043e547f9aa8.0d80bda35faf341dc4bfd70bc8089cc6.jpeg" alt="PT-1"> <h3>PANTS 01</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://img.abercrombie.com/is/image/anf/KIC_156-2422-0803-900_prod1?policy=product-large" alt="PT-2"> <h3>PANTS 02</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://i5.walmartimages.com/seo/Dvprdro-Sweatpants-for-Men-Lightweight-Fleece-Elastic-Bottom-Casual-Pants-Jogger-Wicking-Breathable-Sweatpants_36220152-bc78-4c48-860e-cd38344f8734.0054009a90651fc0b4fedfd1b61daf1b.jpeg?odnHeight=640&odnWidth=640&odnBg=FFFFFF" alt="PT-3"> <h3>PANTS 03</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://tse1.mm.bing.net/th/id/OIP.FsXZ2F4xdfewKtObhrCQ2AHaLG?rs=1&pid=ImgDetMain&o=7&rm=3" alt="PT-4"> <h3>PANTS 04</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://tse4.mm.bing.net/th/id/OIP.4spyXKhk0-4FxQei6qM3zAHaGm?rs=1&pid=ImgDetMain&o=7&rm=3" alt="PT-5"> <h3>PANTS 05</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://tse3.mm.bing.net/th/id/OIP.9rCmiq1ZygXcvKqD-MIfCgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="PT-6"> <h3>PANTS 06</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://tse2.mm.bing.net/th/id/OIP.e4F56jiWgNz_cbKmvP1FHgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="PT-7"> <h3>PANTS 07</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://images.esellerpro.com/2296/I/150/82/Helikon%20UTP%20Trousers%20Ripstop%20Black%20ALL_1.jpg" alt="PT-8"> <h3>PANTS 08</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://tse3.mm.bing.net/th/id/OIP.IPpqkP9qg10hzfXxXKslWAHaKu?rs=1&pid=ImgDetMain&o=7&rm=3" alt="PT-9"> <h3>PANTS 09</h3> <p>R850.00</p> </div>
+            <div class="item pants"> <img src="https://tse4.mm.bing.net/th/id/OIP.GsNF0KLt-LZVlo7yV73WmgHaJ4?w=750&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="PT-10"> <h3>PANTS 10</h3> <p>R850.00</p> </div>
+
+            <div class="item hoodie"> <img src="https://th.bing.com/th/id/R.ae5ca99b1b66f10e8654d50b0c0f6273?rik=1HUSXItrVGqwEw&pid=ImgRaw&r=0" alt="HD-1"> <h3>HOODIE 01</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://m.media-amazon.com/images/I/61b5L9WATpL._AC_SL1500_.jpg" alt="HD-2"> <h3>HOODIE 02</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://tse2.mm.bing.net/th/id/OIP.FZ_eroQ9nIVL8k6TmntZvgHaHa?w=1200&h=1200&rs=1&pid=ImgDetMain&o=7&rm=3" alt="HD-3"> <h3>HOODIE 03</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://tse3.mm.bing.net/th/id/OIP.16_0u4FeFGa8D23oASdQ8AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="HD-4"> <h3>HOODIE 04</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://litb-cgis.rightinthebox.com/images/640x640/202310/bps/product/inc/laedlu1697710145962.jpg" alt="HD-5"> <h3>HOODIE 05</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://i5.walmartimages.com/seo/Graphic-Hoodie-for-Men-Stylish-Casual-Christmas-Unisex-Hoodies-3D-Print-Pullover-Hooded-Sweatshirt-with-Big-Pocket-4X-Large-Green_8482e78f-c111-4e19-94b4-572cf1177088.12fe9c0d6baa137b0d2a4d2dff279e9e.jpeg" alt="HD-6"> <h3>HOODIE 06</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://img.freepik.com/premium-photo/realistic-green-hoodie-mockup-design_1021945-743.jpg" alt="HD-7"> <h3>HOODIE 07</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://i5.walmartimages.com/seo/DDAPJ-pyju-Big-Tall-Hoodies-Men-Prime-Day-Deals-Gradient-Print-Hooded-Sweatshirt-Athletic-Drawstring-Pullover-Hoodie-Long-Sleeve-Pocket-Sweatshirts-S_95da338b-00f8-486e-884e-c4c33086b065.0169e0996bcb5a510c62cd58bd7713e5.jpeg" alt="HD-8"> <h3>HOODIE 08</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://img.hollisterco.com/is/image/anf/KIC_322-2746-0797-410_prod1?policy=product-large" alt="HD-9"> <h3>HOODIE 09</h3> <p>R1200.00</p> </div>
+            <div class="item hoodie"> <img src="https://tse2.mm.bing.net/th/id/OIP.WaN905O9os_1_zV5ym5A-QHaJh?w=746&h=960&rs=1&pid=ImgDetMain&o=7&rm=3" alt="HD-10"> <h3>HOODIE 10</h3> <p>R1200.00</p> </div>
+
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-1"> <h3>HAT 01</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-2"> <h3>HAT 02</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-3"> <h3>HAT 03</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-4"> <h3>HAT 04</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-5"> <h3>HAT 05</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-6"> <h3>HAT 06</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-7"> <h3>HAT 07</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-8"> <h3>HAT 08</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-9"> <h3>HAT 09</h3> <p>R350.00</p> </div>
+            <div class="item hats"> <img src="IMG_PATH" alt="HT-10"> <h3>HAT 10</h3> <p>R350.00</p> </div>
+
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-1"> <h3>ACC 01</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-2"> <h3>ACC 02</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-3"> <h3>ACC 03</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-4"> <h3>ACC 04</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-5"> <h3>ACC 05</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-6"> <h3>ACC 06</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-7"> <h3>ACC 07</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-8"> <h3>ACC 08</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-9"> <h3>ACC 09</h3> <p>R250.00</p> </div>
+            <div class="item acc"> <img src="IMG_PATH" alt="AC-10"> <h3>ACC 10</h3> <p>R250.00</p> </div>
+        </div>
+    </section>
+
+    <section id="about" class="page">
+        <div class="about-grid">
+            <div class="about-hero">AETHER & AXIS</div>
+            <div class="about-content">
+                <h2>THE PHILOSOPHY</h2>
+                <p>WE OPERATE AT THE INTERSECTION OF RAW INDUSTRIALISM AND REFINED TAILORING. AETHER & AXIS IS NOT A BRAND; IT IS A PERMANENT COLLECTION FOR THE MODERN MINIMALIST.</p>
+                <h2>THE CONSTRUCTION</h2>
+                <p>EACH GARMENT IS BUILT TO WITHSTAND TIME. FROM 500GSM REINFORCED JERSEY TO MILITARY-GRADE HARDWARE, QUALITY IS OUR ONLY METRIC.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="page">
+        <div class="contact-card">
+            <div class="contact-header">ACQUISITION INQUIRY</div>
+            <p>AS WE DO NOT USE AUTOMATED CHECKOUTS, PLEASE SPECIFY THE ITEM CODE (E.G., HD-01) FOR AVAILABILITY AND PAYMENT INSTRUCTIONS.</p>
+            <form class="pro-form">
+                <input type="text" placeholder="NAME" required>
+                <input type="email" placeholder="EMAIL" required>
+                <textarea placeholder="INQUIRY DETAILS..."></textarea>
+                <button type="submit">SUBMIT REQUEST</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
