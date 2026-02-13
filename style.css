@@ -96,3 +96,48 @@ body {
 ::-webkit-scrollbar { width: 5px; }
 ::-webkit-scrollbar-track { background: #080808; }
 ::-webkit-scrollbar-thumb { background: var(--primary); }
+
+/* --- FOOTER STYLES --- */
+.main-footer {
+    padding: 60px 50px 40px;
+    text-align: center;
+    background: var(--bg);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-line {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #222, transparent);
+    margin-bottom: 30px;
+}
+
+.main-footer p {
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+    color: #444;
+    margin: 10px 0;
+}
+
+.credit {
+    font-weight: 700;
+}
+
+.cc-brand {
+    color: var(--primary); /* This uses your Mint Green color */
+    text-shadow: 0 0 10px rgba(188, 255, 0, 0.3);
+    letter-spacing: 1px;
+    margin-left: 5px;
+}
+
+.cc-link {
+    text-decoration: none; /* Removes the underline */
+    transition: 0.3s ease;
+}
+
+.cc-link:hover .cc-brand {
+    color: #ffffff; /* Changes Mint to White when you hover over it */
+    text-shadow: 0 0 15px var(--primary); /* Makes the glow stronger on hover */
+    cursor: pointer;
+}
